@@ -15,6 +15,7 @@ Welcome to the place-my-order wiki!
 * http://api.rubyonrails.org/classes/ActionController/RequestForgeryProtection.html
 * http://docs.slimerjs.org/0.8/differences-with-phantomjs.html
 * https://docs.travis-ci.com/
+* https://travis-ci.com/plans
 
 
 ## Console
