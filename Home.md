@@ -16,6 +16,7 @@ Welcome to the place-my-order wiki!
 * http://docs.slimerjs.org/0.8/differences-with-phantomjs.html
 * https://docs.travis-ci.com/
 * https://travis-ci.com/plans
+* https://docs.travis-ci.com/user/getting-started/
 
 
 ## Console
