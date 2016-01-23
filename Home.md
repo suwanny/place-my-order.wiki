@@ -17,6 +17,7 @@ Welcome to the place-my-order wiki!
 * https://docs.travis-ci.com/
 * https://travis-ci.com/plans
 * https://docs.travis-ci.com/user/getting-started/
+* https://github.com/bitovi-components/bit-tabs
 
 
 ## Console
